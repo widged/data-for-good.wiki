@@ -4,6 +4,12 @@ Data for good challenges bring people to work together for a short period of tim
 
 Docker containers offer you a way to share a full setup between team members without having to change the usual setup on your machine. 
 
+[Docker official doc](https://docs.docker.com/mac/started/)
+
+[Getting Started With Docker Containers](http://devopscube.com/getting-started-with-docker-contianers/)
+
+### Javascript Containers
+
 [Dockerizing a Node.js web app](https://docs.docker.com/examples/nodejs_web_app/)
 
 [Running a MEAN web application in Docker containers on AWS](https://blog.codeship.com/running-mean-web-application-docker-containers-aws/)
