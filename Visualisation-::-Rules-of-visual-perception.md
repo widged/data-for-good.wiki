@@ -26,3 +26,5 @@
 ## Gestalt Theory of Perception
 
 [Design Principles: Visual Perception And The Principles Of Gestalt](http://www.smashingmagazine.com/2014/03/design-principles-visual-perception-and-the-principles-of-gestalt/) by Smashing Magazine
+
+![gestalt principles](https://atrowpoole.files.wordpress.com/2014/07/blog-gestalt-principles.jpg)
