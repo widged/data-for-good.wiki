@@ -4,4 +4,4 @@
 ## Deep Learning
 
 
-## Connectionism
+## Connectionism (Neural Networks)
