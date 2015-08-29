@@ -37,11 +37,13 @@
 
 ![textvis preview](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOPCcppbz8_cAuz8jaz8XhgpTK-YfQAjmHyeU1mT-wxhSI7402sw)
 
+#### Maps
+
+[Maps gallery](http://www.scimaps.org/browse_maps/index)
+
 ### Worth a mention
 
 [Gallery of Data Visualisation](http://euclid.psych.yorku.ca/SCS/Gallery/noframes.html), covering bright ideas, graphical excellence and visual delights
-
-[Maps gallery](http://www.scimaps.org/browse_maps/index)
 
 Head to pinterest and search for boards with visualisation in their name. For instance, (my board)[https://www.pinterest.com/mariellelange/data-visualisation/]
 
