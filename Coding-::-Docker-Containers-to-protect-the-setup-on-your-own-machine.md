@@ -18,7 +18,6 @@ Docker containers offer you a way to share a full setup between team members wit
 
 [Data Science and Docker working together](http://billchambers.me/projects/2015/01/18/python-datascience-and-docker.html)
 
-[A modern guide to getting started with Data Science and Python](http://twiecki.github.io/blog/2014/11/18/python-for-data-science/)
 
 #### Sample Dockerfiles
 
