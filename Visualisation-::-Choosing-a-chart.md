@@ -22,6 +22,8 @@
 
 [The data visualisation catalogue, by function](http://www.datavizcatalogue.com/search.html)
 
+![dataviz catalogue preview](http://datavizblog.files.wordpress.com/2014/03/data-visualisation-catalogue.jpg?w=791&h=605)
+
 ### Subject specific
 
 #### Tree 
