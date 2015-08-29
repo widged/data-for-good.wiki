@@ -1,3 +1,11 @@
+### Binning
+
+> When working on a large dataset, scatterplots might become difficult to read, especially if you are looking for concentrations (densities) to judge the relationship and you have many observations that have the same or very similar values (overplotted points). Binning is a way to group points on the plot in a way that makes it easier to spot patterns.
+
+[Hexagonal Binning – a new method of visualization for data analysis](http://www.meccanismocomplesso.org/en/hexagonal-binning/)
+
+![hexagonal binning on map](http://www.meccanismocomplesso.org/wp-content/uploads/2014/01/hexbins-choropleth02.jpg)
+
 ### Edge bundling
 
 [Hierarchical Edge Bundles: Visualization of Adjacency Relations in Hierarchical Data](http://www.aviz.fr/wiki/uploads/Teaching2014/bundles_infovis.pdf) (pdf, academic paper)
