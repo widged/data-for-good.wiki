@@ -6,6 +6,13 @@
 
 ![What representation works best for each data type](https://s-media-cache-ak0.pinimg.com/736x/63/23/12/63231267ce94f9dd771d353f196bdac3.jpg)
 
+
+## Preattentive processing
+
+> Data encoded with retinal variables are easier to discriminate because they can be processed pre-attentively. 
+
+[Attention and Visual Memory in Visualization and Computer Graphics](http://www.csc.ncsu.edu/faculty/healey/download/tvcg.11.pdf) (pdf, academic article)
+
 ## Visual Perception
 
 [CS 171 - Visualization](https://drive.google.com/folderview?id=0BxYkKyLxfsNVN2l0Y1lFbUdIOGc) ([course](http://www.cs171.org/) slides, Harvard School of Engineering)
