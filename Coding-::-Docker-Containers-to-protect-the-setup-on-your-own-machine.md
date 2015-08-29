@@ -18,6 +18,7 @@ Docker containers offer you a way to share a full setup between team members wit
 
 [Data Science and Docker working together](http://billchambers.me/projects/2015/01/18/python-datascience-and-docker.html)
 
+[Rocker: Docker containers for R](http://blog.revolutionanalytics.com/2014/10/rocker-docker-containers-for-r.html)
 
 #### Sample Dockerfiles
 
