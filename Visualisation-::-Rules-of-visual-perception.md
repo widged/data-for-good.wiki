@@ -36,3 +36,7 @@
 ## Abrupt vs Smooth transitions
 
 [Abrupt vs Smooth transitions in spatial visualisations](http://slideplayer.com/slide/737296/)
+
+## Worth a mention - Aesthetics of Information Visualization
+
+[Aesthetics of Information Visualization](http://infoscape.org/publications/iv07.pdf) (pdf, academic article)
