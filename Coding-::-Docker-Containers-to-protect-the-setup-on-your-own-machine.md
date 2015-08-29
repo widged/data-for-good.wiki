@@ -10,7 +10,15 @@ Docker containers offer you a way to share a full setup between team members wit
 
 ### Docker for data science
 
-[Tutorial](http://www.slideshare.net/CalvinGiles/docker-for-data-science) (slideshare)
+#### Tutorials
+
+[Docker for data science](http://www.slideshare.net/CalvinGiles/docker-for-data-science) (slideshare) by GalvinGiles.
+
+[Docker for data geeks](http://chrisvoncsefalvay.com/2015/05/02/docker-for-data-geeks/)
+
+[Data Science and Docker working together](http://billchambers.me/projects/2015/01/18/python-datascience-and-docker.html)
+
+#### Sample Dockerfiles
 
 [Data-science dockerfile](https://gist.github.com/tristanwietsma/7867667) by @tristanwietsma, with ipython-notebook, python-numpy python-setuptools python-scipy, libopenblas-dev, python-matplotlib, python-pandas, python-sklearn
 
