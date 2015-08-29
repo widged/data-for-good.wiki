@@ -22,7 +22,16 @@
 
 [The data visualisation catalogue, by function](http://www.datavizcatalogue.com/search.html)
 
+### Subject specific
+
+#### Tree 
 [Treevis.net - A Visual Bibliography of Tree Visualization 2.0 by Hans-Jörg Schulz](http://www.informatik.uni-rostock.de/~hs162/treeposter/poster.html#detailview)
+
+#### Text
+
+[Text Visualization Browser](http://textvis.lnu.se/)
+
+![preview](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOPCcppbz8_cAuz8jaz8XhgpTK-YfQAjmHyeU1mT-wxhSI7402sw)
 
 ### Worth a mention
 
