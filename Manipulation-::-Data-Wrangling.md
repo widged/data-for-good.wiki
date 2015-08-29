@@ -36,6 +36,10 @@ Regular expressions are patterns used to match character combinations in strings
 
 [Stream playground](http://nodestreams.com/) will show you how you can easily transform data held in json or csv files. There is a bit of a learning curve for streams in nodejs (mostly due to poor documentation), but if you want to get serious about data processing with nodejs, you must make the time to learn to use them. The [event-stream](https://github.com/dominictarr/event-stream) package has various utilities that will help get things done quickly.
 
+Libraries that embrace functional programming typically have loads of functions to transform data. Check out [lodash](https://lodash.com/).
+
+For complex sequences of transformations, map reduce way, read about [Transducers](http://jlongster.com/Transducers.js--A-JavaScript-Library-for-Transformation-of-Data). 
+
 ## Courses
 
 [Coursera, search for `data science`](https://www.coursera.org/courses?query=data%20science). They are free and some of them are of truly excellent quality.
