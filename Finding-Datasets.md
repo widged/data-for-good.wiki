@@ -1,0 +1,1 @@
+[List of New Zealand Datasets and APIs](https://github.com/PrototypeAlex/new-zealand-data) by @PrototypeAlex
