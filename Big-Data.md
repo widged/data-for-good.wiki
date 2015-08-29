@@ -1,1 +1,1 @@
-See [[Map reduce|Reduction: Map Reduce]]
+See [[Map reduce|Reduction :: Map Reduce]]
