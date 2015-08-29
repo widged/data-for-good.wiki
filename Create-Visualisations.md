@@ -20,6 +20,16 @@
 
 [list of d3js libraries](https://gist.github.com/widged/6820559)
 
+[Vega](https://vega.github.io/) Vega is a declarative format for creating, saving, and sharing visualization designs. With Vega, visualizations are described in JSON, and generate interactive views using either HTML5 Canvas or SVG.
+
+### Python
+
+[ggplot](http://blog.yhathq.com/posts/ggplot-for-python.html)
+
+### StatsR
+
+[ggplot2](http://docs.ggplot2.org/current/#)
+
 ## From Scratch
 
 ### Javascript 
