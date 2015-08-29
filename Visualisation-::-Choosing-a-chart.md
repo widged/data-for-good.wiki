@@ -2,6 +2,8 @@
 
 [The Graphic Continuum](http://blog.visual.ly/graphic-continuum/). Poster taxonomy of different types of charts, and how they all relate to each other.
 
+![Graphic Continuum preview](http://blog.visual.ly/wp-content/uploads/2014/09/image-6.png)
+
 [A Taxonomy of Data Visualization](http://visualizing.org/stories/taxonomy-data-visualization)
 
 [A Tour through the Visualization Zoo](https://queue.acm.org/detail.cfm?id=1805128) by Jeffrey Heer, Michael Bostock, and Vadim Ogievetsky
@@ -16,9 +18,13 @@
 
 [Graphics cheat sheet](http://www.billiondollargraphics.com/GraphicsCheatSheet_GMG.pdf) (pdf)
 
+![Graphics cheat sheet preview](http://www.billiondollargraphics.com/newsletter17/GraphicsCheatSheet.gif)
+
 [Patterns for Information Visualization](http://www.targetprocess.com/articles/information-visualization/)
 
 [Types of information visualisation](http://designisforsharing.com/post/9559565629/types-of-information-visualization-edward)
+
+![types preview](http://33.media.tumblr.com/tumblr_lqpm4yx5v11qaqvfeo1_1280.gif)
 
 [Introduction to Data Visualization: Visualization Types](http://guides.library.duke.edu/datavis/vis_types)
 
