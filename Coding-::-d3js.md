@@ -1,5 +1,7 @@
 ## Learning d3js
 
+[d3js, official website](http://d3js.org/)
+
 ### Demos
 
 * [d3 gallery](http://christopheviau.com/d3list/gallery.html)
@@ -45,6 +47,10 @@ or
 From now on, you can simply drag that file in any demo folder and double click on it. No need to open the command line anymore.
 
 On Windows, download the [windows webserver](https://github.com/GerHobbelt/Developing-a-D3.js-Edge/tree/master/webserver) provided with the sample code of developing a d3js edge. As per the instructions given "Start the application and drag index.html onto the window to have the server serve this collection."
+
+### Cheatsheets
+
+[d3js cheatsheet](http://www.jeromecukier.net/wp-content/uploads/2012/10/d3-cheat-sheet.pdf) by Jerome Cukier
 
 ### Get inspired by the best
 
