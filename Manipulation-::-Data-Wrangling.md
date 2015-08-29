@@ -32,3 +32,6 @@ Regular expressions are patterns used to match character combinations in strings
 
 ![Data Wrangling in R preview](https://www.rstudio.com/wp-content/uploads/2015/03/data-wrangling-cheatsheet.png)
 
+## Courses
+
+[Coursera, search for `data science`](https://www.coursera.org/courses?query=data%20science)
