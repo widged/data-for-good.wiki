@@ -8,10 +8,3 @@ Docker containers offer you a way to share a full setup between team members wit
 
 [Getting Started With Docker Containers](http://devopscube.com/getting-started-with-docker-contianers/)
 
-### Javascript Containers
-
-[Dockerizing a Node.js web app](https://docs.docker.com/examples/nodejs_web_app/)
-
-[Running a MEAN web application in Docker containers on AWS](https://blog.codeship.com/running-mean-web-application-docker-containers-aws/)
-
-[Getting started with Docker and MeanJS](https://blog.giantswarm.io/getting-started-with-docker-and-meanjs/)
