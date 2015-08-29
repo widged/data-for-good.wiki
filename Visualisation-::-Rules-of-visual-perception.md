@@ -25,6 +25,8 @@
 
 [Data Visualization for Human Perception](https://www.interaction-design.org/encyclopedia/data_visualization_for_human_perception.html) by Stephen Few
 
+[Graphical perception – learn the fundamentals first](http://flowingdata.com/2010/03/20/graphical-perception-learn-the-fundamentals-first/), by flowing data
+
 ## Gestalt Theory of Perception
 
 [Design Principles: Visual Perception And The Principles Of Gestalt](http://www.smashingmagazine.com/2014/03/design-principles-visual-perception-and-the-principles-of-gestalt/) by Smashing Magazine
