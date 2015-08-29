@@ -12,11 +12,15 @@ Regular expressions are patterns used to match character combinations in strings
 
 ## Tools 
 
-## Downloadable
+### Downloadable
+
+[OpenOffice calc](https://www.openoffice.org/product/calc.html) - Free spreadsheet application.
 
 [OpenRefine](http://openrefine.org/) - A free, [open source](https://github.com/OpenRefine/OpenRefine) power tool for working with messy data and improving it.
 
-## Online
+
+
+### Online
 
 [Google Spreadsheet](https://www.google.co.nz/sheets/about/) - Built-in formulas, pivot tables and conditional formatting options.
 
