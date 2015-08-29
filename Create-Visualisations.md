@@ -11,7 +11,7 @@
 
 ### Javascript
 
-[Datawrapper](https://datawrapper.de/)
+[Datawrapper](https://datawrapper.de/) - Open source tool helping everyone to create simple, correct and embeddable charts in minutes.
 
 [Polestar](https://github.com/uwdata/polestar) - Lightweight Tableau-style User Interface for visual analysis. ([online demo](http://uwdata.github.io/polestar/)). From the same team [Voyager](https://github.com/uwdata/voyager) - Visualization browser for open-ended data exploration ([online demo](http://uwdata.github.io/voyager/#/)).
 
