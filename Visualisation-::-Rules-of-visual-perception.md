@@ -22,3 +22,7 @@
 [CS 171 - Visualization](https://drive.google.com/folderview?id=0BxYkKyLxfsNVN2l0Y1lFbUdIOGc) ([course](http://www.cs171.org/) slides, Harvard School of Engineering)
 
 [Data Visualization for Human Perception](https://www.interaction-design.org/encyclopedia/data_visualization_for_human_perception.html) by Stephen Few
+
+## Gestalt Theory of Perception
+
+[Design Principles: Visual Perception And The Principles Of Gestalt](http://www.smashingmagazine.com/2014/03/design-principles-visual-perception-and-the-principles-of-gestalt/) by Smashing Magazine
