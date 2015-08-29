@@ -12,4 +12,6 @@ Docker containers offer you a way to share a full setup between team members wit
 
 [Tutorial](http://www.slideshare.net/CalvinGiles/docker-for-data-science) (slideshare)
 
-[Data-science dockerfile](https://gist.github.com/tristanwietsma/7867667), with ipython-notebook, python-numpy python-setuptools python-scipy, libopenblas-dev, python-matplotlib, python-pandas, python-sklearn
+[Data-science dockerfile](https://gist.github.com/tristanwietsma/7867667) by @tristanwietsma, with ipython-notebook, python-numpy python-setuptools python-scipy, libopenblas-dev, python-matplotlib, python-pandas, python-sklearn
+
+[datascience-docker](https://github.com/wiseio/datascience-docker/blob/master/datascience-base/Dockerfile) by @wiseio, with anaconda, scipy, numpy, scikit-learn, scikit-image, pandas, matplotlib seaborn, ipython-notebook
