@@ -32,6 +32,10 @@ Regular expressions are patterns used to match character combinations in strings
 
 ![Data Wrangling in R preview](https://www.rstudio.com/wp-content/uploads/2015/03/data-wrangling-cheatsheet.png)
 
+#### Javascript 
+
+[Stream playground](http://nodestreams.com/) will show you how you can easily transform data held in json or csv files. There is a bit of a learning curve for streams in nodejs (mostly due to poor documentation), but if you want to get serious about data processing with nodejs, you must make the time to learn to use them. The [event-stream](https://github.com/dominictarr/event-stream) package has various utilities that will help get things done quickly.
+
 ## Courses
 
 [Coursera, search for `data science`](https://www.coursera.org/courses?query=data%20science). They are free and some of them are of truly excellent quality.
