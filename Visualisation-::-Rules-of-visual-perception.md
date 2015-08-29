@@ -13,6 +13,8 @@
 
 [Attention and Visual Memory in Visualization and Computer Graphics](http://www.csc.ncsu.edu/faculty/healey/download/tvcg.11.pdf) (pdf, academic article)
 
+[The science behind data visualisation](http://www.creativebloq.com/design/science-behind-data-visualisation-8135496)
+
 ## Visual Perception
 
 [Perception in Visualization](￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼www.csc.ncsu.edu/faculty/healey/PP/index.html)
