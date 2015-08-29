@@ -3,3 +3,7 @@
 [Story Telling with Data](http://higherlogicdownload.s3.amazonaws.com/AMSTAT/62ac7e8c-c7ec-4e98-b58b-dd540bf9e0d9/UploadedImages/dvc2014/Veena%20MendirattaASA%20Storytelling%20with%20Data%20Visualization.pdf)
 
 [What makes a data visualization memorable?](http://www.seas.harvard.edu/news/2013/10/what-makes-data-visualization-memorable)
+
+## Worth a mention
+
+[The secret structure of great talks](http://www.ted.com/talks/nancy_duarte_the_secret_structure_of_great_talks) by Nancy Duarte. It focuses on slide based presentations, but it's all about telling stories with data. 
