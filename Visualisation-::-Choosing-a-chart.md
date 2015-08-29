@@ -8,6 +8,8 @@
 
 [Chart chooser diagram](https://apandre.wordpress.com/dataviews/choiceofchart/) (classical charts)
 
+![chart chooser preview](http://extremepresentation.typepad.com/.a/6a00d8341bfd2e53ef00e553577fea8833-800pi)
+
 [Data Visualization: Modern Approaches](http://www.smashingmagazine.com/2007/08/02/data-visualization-modern-approaches/)
 
 [Designing Effective Tables and Graphs](https://www.perceptualedge.com/images/Effective_Chart_Design.pdf) by Stephen Few, with a Graph Selection Matrix
