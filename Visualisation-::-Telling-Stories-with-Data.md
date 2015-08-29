@@ -6,4 +6,4 @@
 
 ## Worth a mention
 
-[The secret structure of great talks](http://www.ted.com/talks/nancy_duarte_the_secret_structure_of_great_talks) by Nancy Duarte. It focuses on slide based presentations, but it's all about telling stories with data. 
+[The secret structure of great talks](http://www.ted.com/talks/nancy_duarte_the_secret_structure_of_great_talks) by Nancy Duarte. It focuses on slide based presentations, but it's all about telling stories with data. You can get a feel of her approach in her blog article [The Most Overlooked Vehicle for Making Your Ideas Go Viral](https://www.linkedin.com/pulse/20140224180921-172811-the-most-overlooked-vehicle-for-making-your-ideas-go-viral)
