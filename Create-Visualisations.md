@@ -13,6 +13,7 @@
 
 [Datawrapper](https://datawrapper.de/)
 
+[Polestar](https://github.com/uwdata/polestar) - Lightweight Tableau-style User Interface for visual analysis.
 
 ## With very little code
 
