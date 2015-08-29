@@ -1,2 +1,3 @@
 The goal of this project is to provide resources and pointers for persons participating in data for good projects. A key requirement for these is to be able to rapidly get productive (most projects are expected to last less than a month) at no cost (all participants are volunteer). 
 
+Initially, I provide links and pointers to resources and concepts that I have come across during my data manipulation experiments. The goal is to slowly add boilerplate code for different data manipulation scenarios. 
