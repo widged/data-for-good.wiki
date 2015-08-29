@@ -13,7 +13,7 @@
 
 [Datawrapper](https://datawrapper.de/)
 
-[Polestar](https://github.com/uwdata/polestar) - Lightweight Tableau-style User Interface for visual analysis. Try it [online](http://uwdata.github.io/polestar/). From the same team [Voyager](https://github.com/uwdata/voyager) - Visualization browser for open-ended data exploration. Try it [online](http://uwdata.github.io/voyager/#/).
+[Polestar](https://github.com/uwdata/polestar) - Lightweight Tableau-style User Interface for visual analysis. ([online demo](http://uwdata.github.io/polestar/)). From the same team [Voyager](https://github.com/uwdata/voyager) - Visualization browser for open-ended data exploration ([online demo](http://uwdata.github.io/voyager/#/)).
 
 ## With very little code
 
