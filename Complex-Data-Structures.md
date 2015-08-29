@@ -16,6 +16,8 @@ See RDF.
 
 Triples have the form `<subject> <predicate> <object>`, while quads would have a form along the lines of `<context> <subject> <predicate> <object>`.
 
+[Triplestore](https://en.wikipedia.org/wiki/Triplestore)
+
 ## Tuple
 
 A tuple is a finite ordered list of elements. In mathematics, an n-tuple is a sequence (or ordered list) of n elements, where n is a non-negative integer. There is only one 0-tuple, an empty sequence. An n-tuple is defined inductively using the construction of an ordered pair. [Wikipedia](https://en.wikipedia.org/wiki/Tuple)
