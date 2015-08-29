@@ -31,6 +31,10 @@
 
 [ggplot2](http://docs.ggplot2.org/current/#)
 
+[ggplot2 cheatsheet](https://www.rstudio.com/wp-content/uploads/2015/08/ggplot2-cheatsheet.pdf)
+
+![ggplot2 cheatsheet preview](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.png)
+
 ## From Scratch
 
 ### Javascript 
