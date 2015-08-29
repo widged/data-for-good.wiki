@@ -40,3 +40,7 @@
 ## Worth a mention - Aesthetics of Information Visualization
 
 [Aesthetics of Information Visualization](http://infoscape.org/publications/iv07.pdf) (pdf, academic article)
+
+![Principles of design](http://blog.fidmdigitalarts.com/wp-content/uploads/2013/08/principles-of-design-cheatsheet.jpg)
+
+![Elements of design](http://media02.hongkiat.com/cheatsheet-graphic-designers/elements-of-design.jpg)
