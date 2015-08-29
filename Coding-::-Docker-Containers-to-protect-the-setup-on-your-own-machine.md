@@ -25,3 +25,5 @@ Docker containers offer you a way to share a full setup between team members wit
 [Data-science dockerfile](https://gist.github.com/tristanwietsma/7867667) by @tristanwietsma, with ipython-notebook, python-numpy python-setuptools python-scipy, libopenblas-dev, python-matplotlib, python-pandas, python-sklearn
 
 [datascience-docker](https://github.com/wiseio/datascience-docker/blob/master/datascience-base/Dockerfile) by @wiseio, with anaconda, scipy, numpy, scikit-learn, scikit-image, pandas, matplotlib seaborn, ipython-notebook
+
+[Rocker](https://github.com/rocker-org/rocker) - Dockerfiles for different Docker containers of interest to R users.
