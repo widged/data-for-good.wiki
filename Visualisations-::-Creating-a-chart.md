@@ -39,6 +39,5 @@
 
 ### Javascript 
 
-[d3js](http://d3js.org/)
+[[d3js|Coding :: d3js]]
 
-[d3js cheatsheet](http://www.jeromecukier.net/wp-content/uploads/2012/10/d3-cheat-sheet.pdf) by Jerome Cukier
