@@ -28,5 +28,7 @@ Regular expressions are patterns used to match character combinations in strings
 
 #### Stats R
 
-![Data Wrangling in R](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
+[Data Wrangling in R](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
+
+![Data Wrangling in R preview](https://www.rstudio.com/wp-content/uploads/2015/03/data-wrangling-cheatsheet.png)
 
