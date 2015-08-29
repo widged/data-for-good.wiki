@@ -15,4 +15,6 @@
 
 ## Visual Perception
 
+[Perception in Visualization](￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼www.csc.ncsu.edu/faculty/healey/PP/index.html)
+
 [CS 171 - Visualization](https://drive.google.com/folderview?id=0BxYkKyLxfsNVN2l0Y1lFbUdIOGc) ([course](http://www.cs171.org/) slides, Harvard School of Engineering)
