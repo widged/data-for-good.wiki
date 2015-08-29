@@ -13,4 +13,4 @@ OWL, RDF, triples, turtle
 
 Related: 
 
-[[Graph databases|Graph databases]]
+[[Graph databases|Data Stores :: Graph databases]]
