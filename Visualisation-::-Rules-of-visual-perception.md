@@ -15,7 +15,7 @@
 
 [The science behind data visualisation](http://www.creativebloq.com/design/science-behind-data-visualisation-8135496)
 
-[Pre-attentive characteristics](http://image.slidesharecdn.com/cursusivpvgent-150529071901-lva1-app6892/95/visualisation-introduction-guidelines-principles-and-design-75-638.jpg?cb=1433490850)
+![Pre-attentive characteristics](http://image.slidesharecdn.com/cursusivpvgent-150529071901-lva1-app6892/95/visualisation-introduction-guidelines-principles-and-design-75-638.jpg?cb=1433490850)
 
 ## Visual Perception
 
