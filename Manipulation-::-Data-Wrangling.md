@@ -34,4 +34,4 @@ Regular expressions are patterns used to match character combinations in strings
 
 ## Courses
 
-[Coursera, search for `data science`](https://www.coursera.org/courses?query=data%20science). They are 100% and some of them are truly of excellent quality.
+[Coursera, search for `data science`](https://www.coursera.org/courses?query=data%20science). They are free and some of them are truly of excellent quality.
