@@ -55,7 +55,7 @@
 
 Head to pinterest and search for boards with visualisation in their name. For instance, (my board)[https://www.pinterest.com/mariellelange/data-visualisation/]
 
-### If who don't mind reading academic literature
+### If you don't mind reading academic literature
 
 [A Survey on Information Visualization: Recent Advances and Challenges](http://cgcad.thss.tsinghua.edu.cn/shixia/publications/InfovisSurvey/paper.pdf)
 
