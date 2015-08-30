@@ -9,3 +9,5 @@ Shareable stores (Google spreadsheets)
 NoSQL
 
 SQL
+
+Graph
