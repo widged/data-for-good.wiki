@@ -15,6 +15,8 @@
 
 [Polestar](https://github.com/uwdata/polestar) - Lightweight Tableau-style User Interface for visual analysis. ([online demo](http://uwdata.github.io/polestar/)). From the same team [Voyager](https://github.com/uwdata/voyager) - Visualization browser for open-ended data exploration ([online demo](http://uwdata.github.io/voyager/#/)).
 
+[ChartBuilder](http://quartz.github.io/Chartbuilder/) - [open source] (https://github.com/Quartz/Chartbuilder) charting application that facilitates easy creation of simple beautiful charts.
+
 ## With very little code
 
 ### Javascript, d3js
