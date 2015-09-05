@@ -1,1 +1,5 @@
 [List of New Zealand Datasets and APIs](https://github.com/PrototypeAlex/new-zealand-data) by @PrototypeAlex
+
+[reddit/datasets](https://www.reddit.com/r/datasets)
+
+[Plethora of Open Data Repositories](http://www.datasciencecentral.com/profiles/blogs/a-plethora-of-open-data-repositories-i-e-thousands)
