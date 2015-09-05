@@ -24,6 +24,8 @@ Regular expressions are patterns used to match character combinations in strings
 
 [DataWrangler](http://vis.stanford.edu/wrangler/app/) by the Standford Vis team - Wrangler is an interactive tool for data cleaning and transformation. Spend less time formatting and more time analyzing your data. Javascript Source code on [github](https://github.com/StanfordHCI/wrangler)
 
+[free data visualisation](https://my.infocaptor.com/free_data_visualization.php)
+
 ### Code
 
 #### Stats R
