@@ -10,4 +10,4 @@
 
 [Open Data Network](http://www.opendatanetwork.com/)
 
-[Open Data Monitor](http://opendatamonitor.eu/frontend/web/index.php?r=dashboard%2Findex)
+[European Data Catalogues](http://opendatamonitor.eu/frontend/web/index.php?r=dashboard%2Findex)
