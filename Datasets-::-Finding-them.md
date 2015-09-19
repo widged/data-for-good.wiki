@@ -11,3 +11,5 @@
 [Open Data Network](http://www.opendatanetwork.com/)
 
 [European Data Catalogues](http://opendatamonitor.eu/frontend/web/index.php?r=dashboard%2Findex)
+
+[Network Data](http://www-personal.umich.edu/~mejn/netdata/)
