@@ -9,3 +9,5 @@
 [Awesome Public Datasets](https://github.com/caesar0301/awesome-public-datasets/blob/master/README.rst)
 
 [Open Data Network](http://www.opendatanetwork.com/)
+
+[Open Data Monitor](http://opendatamonitor.eu/frontend/web/index.php?r=dashboard%2Findex)
