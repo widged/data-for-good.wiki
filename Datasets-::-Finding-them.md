@@ -13,3 +13,5 @@
 [European Data Catalogues](http://opendatamonitor.eu/frontend/web/index.php?r=dashboard%2Findex)
 
 [Network Data](http://www-personal.umich.edu/~mejn/netdata/)
+
+[DataHub](http://datahub.io/)
