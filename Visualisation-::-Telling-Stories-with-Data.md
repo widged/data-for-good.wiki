@@ -4,6 +4,8 @@
 
 [What makes a data visualization memorable?](http://www.seas.harvard.edu/news/2013/10/what-makes-data-visualization-memorable)
 
+[Crafting experiences with data visualisations](https://www.youtube.com/watch?v=jQTKnlVSnV8) (video) - This talk explores techniques for designing visualizations- for telling stories - from the most important perspective: the audience’s. 
+
 ## Worth a mention
 
 [Nancy Duarte](http://www.duarte.com/blog/). She focuses on slide-based presentations (powerpoint) but her approach is all about story telling.
