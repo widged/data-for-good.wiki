@@ -49,6 +49,10 @@
 
 [Maps gallery](http://www.scimaps.org/browse_maps/index)
 
+#### Time
+
+[The TimeViz Browser](http://survey.timeviz.net) - A Visual Survey of Visualization Techniques for Time-Oriented Data
+
 ### Worth a mention
 
 [Gallery of Data Visualisation](http://euclid.psych.yorku.ca/SCS/Gallery/noframes.html), covering bright ideas, graphical excellence and visual delights
