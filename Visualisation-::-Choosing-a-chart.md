@@ -57,7 +57,7 @@
 
 [Gallery of Data Visualisation](http://euclid.psych.yorku.ca/SCS/Gallery/noframes.html), covering bright ideas, graphical excellence and visual delights
 
-Head to pinterest and search for boards with visualisation in their name. For instance, (my board)[https://www.pinterest.com/mariellelange/data-visualisation/]
+Head to pinterest and search for boards with visualisation in their name. For instance, [my board](https://www.pinterest.com/mariellelange/data-visualisation/)
 
 ### If you don't mind reading academic literature
 
