@@ -18,7 +18,7 @@
 
 [Graphics cheat sheet](http://www.billiondollargraphics.com/GraphicsCheatSheet_GMG.pdf) (pdf)
 
-![Graphics cheat sheet preview](http://www.billiondollargraphics.com/newsletter17/GraphicsCheatSheet.gif)
+![Graphics cheat sheet preview](http://billiondollargraphics.com/wp-content/uploads/2015/09/Billion-Dollar-Graphics-Graphic-Cheat-Sheet.pdf)
 
 [Patterns for Information Visualization](http://www.targetprocess.com/articles/information-visualization/)
 
